@@ -1,0 +1,14 @@
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.str
+*.vcd
+tb
+__pycache__/
+*.pyc

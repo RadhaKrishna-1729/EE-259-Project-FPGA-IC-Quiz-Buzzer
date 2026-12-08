@@ -1,0 +1,502 @@
+[
+ {
+  "question": "How many flip-flops are needed to build a mod-10 (decade) counter?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "10"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which gate is called the 'universal gate'?",
+  "options": [
+   "XOR",
+   "NAND",
+   "OR",
+   "XNOR"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "The 2's complement of 0101 is:",
+  "options": [
+   "1011",
+   "1010",
+   "0110",
+   "1101"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "Which IC is a 4-bit binary full adder?",
+  "options": [
+   "7447",
+   "7474",
+   "74138",
+   "7483"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "A JK flip-flop with J = K = 1 on every clock edge will:",
+  "options": [
+   "Hold",
+   "Toggle",
+   "Reset",
+   "Set"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "What is the clock frequency of the Arty S7 on-board oscillator?",
+  "options": [
+   "12 MHz",
+   "50 MHz",
+   "100 MHz",
+   "25 MHz"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "Gray code for decimal 3 is:",
+  "options": [
+   "011",
+   "010",
+   "110",
+   "111"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "Which of these is a sequential circuit?",
+  "options": [
+   "Multiplexer",
+   "Decoder",
+   "Shift register",
+   "Full adder"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Number of select lines needed for a 16:1 multiplexer:",
+  "options": [
+   "2",
+   "3",
+   "8",
+   "4"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "Hexadecimal 2F equals decimal:",
+  "options": [
+   "47",
+   "45",
+   "31",
+   "63"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "In a common-cathode 7-segment display, a segment lights when its pin is:",
+  "options": [
+   "Low",
+   "High",
+   "Floating",
+   "Clocked"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "Which Verilog assignment should be used inside a clocked always block?",
+  "options": [
+   "assign",
+   "=",
+   "<=",
+   "force"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "How many bits does one BCD digit use?",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "8"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which IC is a dual D flip-flop?",
+  "options": [
+   "7474",
+   "7400",
+   "7408",
+   "7486"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "Which IC contains four 2-input NAND gates?",
+  "options": [
+   "7402",
+   "7404",
+   "7400",
+   "7408"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which IC is a hex inverter?",
+  "options": [
+   "7400",
+   "7432",
+   "7486",
+   "7404"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "Which IC is a BCD-to-7-segment decoder/driver?",
+  "options": [
+   "7483",
+   "74138",
+   "7490",
+   "7447"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "Which IC is a 3-to-8 line decoder?",
+  "options": [
+   "74151",
+   "74161",
+   "74138",
+   "7447"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which IC is a 4-bit synchronous binary counter?",
+  "options": [
+   "74138",
+   "74161",
+   "7404",
+   "7474"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "Which IC is an 8-to-1 multiplexer?",
+  "options": [
+   "74151",
+   "74138",
+   "7483",
+   "7490"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "A decade counter counts from 0 up to:",
+  "options": [
+   "7",
+   "10",
+   "15",
+   "9"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "How many states does a mod-12 counter have?",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "16"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "What is decimal 13 in binary?",
+  "options": [
+   "1011",
+   "1110",
+   "0111",
+   "1101"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "What is binary 10110 in decimal?",
+  "options": [
+   "20",
+   "24",
+   "26",
+   "22"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "How many 2-input NAND gates make one NOT gate?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "How many inputs does a full adder have?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which expression gives the SUM output of a half adder?",
+  "options": [
+   "A AND B",
+   "A OR B",
+   "A NAND B",
+   "A XOR B"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "How many bits are needed to count from 0 to 20?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "In Verilog, which keyword declares a variable assigned inside an always block?",
+  "options": [
+   "wire",
+   "reg",
+   "assign",
+   "input"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "In Verilog, which operator is the bitwise XOR?",
+  "options": [
+   "^",
+   "&",
+   "|",
+   "~"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "The output Q of a D flip-flop follows D:",
+  "options": [
+   "At all times",
+   "On the active clock edge",
+   "Only when reset is high",
+   "Only at power-up"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "What does a pull-down resistor on an input pin do?",
+  "options": [
+   "Holds the input at 1 when nothing drives it",
+   "Makes the clock faster",
+   "Protects against over-voltage",
+   "Holds the input at 0 when nothing drives it"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "A multiplexed 7-segment display must be refreshed fast enough to avoid:",
+  "options": [
+   "Overheating of the FPGA",
+   "Short circuits",
+   "Loss of the clock",
+   "Visible flicker"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "Contact bounce of a push button typically lasts about:",
+  "options": [
+   "A few milliseconds",
+   "A few nanoseconds",
+   "A few seconds",
+   "A few minutes"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "What does the start bit look like on a UART line?",
+  "options": [
+   "A logic 1 for one bit time",
+   "A logic 0 for one bit time",
+   "A rising clock edge",
+   "A parity bit"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "At which level does a UART line idle?",
+  "options": [
+   "High (1)",
+   "Low (0)",
+   "Floating",
+   "Alternating"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "In the serial format 8N1, the '1' means:",
+  "options": [
+   "One stop bit",
+   "One start bit",
+   "One parity bit",
+   "One data bit"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "Which gate outputs 0 only when both inputs are 1?",
+  "options": [
+   "AND",
+   "NOR",
+   "XOR",
+   "NAND"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "A clock with a 50% duty cycle is high for:",
+  "options": [
+   "Half of each period",
+   "A tenth of each period",
+   "The whole period",
+   "A quarter of each period"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "A clock with a period of 1 ms has a frequency of:",
+  "options": [
+   "1 MHz",
+   "1 kHz",
+   "100 Hz",
+   "10 kHz"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "How many different values can an 8-bit unsigned number take?",
+  "options": [
+   "128",
+   "255",
+   "256",
+   "512"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which number system uses base 8?",
+  "options": [
+   "Binary",
+   "Decimal",
+   "Hexadecimal",
+   "Octal"
+  ],
+  "answer": "D"
+ },
+ {
+  "question": "Hexadecimal A5 equals decimal:",
+  "options": [
+   "155",
+   "175",
+   "165",
+   "185"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which gate implements A'B + AB'?",
+  "options": [
+   "XNOR",
+   "NAND",
+   "XOR",
+   "NOR"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "Which storage element is level-sensitive?",
+  "options": [
+   "D flip-flop (edge-triggered)",
+   "Latch",
+   "Shift register",
+   "Counter"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "How many states does a 4-bit ring counter go through in its normal sequence?",
+  "options": [
+   "8",
+   "4",
+   "16",
+   "2"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "Propagation delay is the time an output takes to:",
+  "options": [
+   "Respond after an input changes",
+   "Complete one clock cycle",
+   "Reach 5 V from 0 V",
+   "Discharge the battery"
+  ],
+  "answer": "A"
+ },
+ {
+  "question": "What does 'synchronous' mean for a counter?",
+  "options": [
+   "It counts only downward",
+   "It has no clock",
+   "All flip-flops share the same clock",
+   "It must be reset every cycle"
+  ],
+  "answer": "C"
+ },
+ {
+  "question": "What is the typical supply voltage of a 74LS TTL IC?",
+  "options": [
+   "1.2 V",
+   "5 V",
+   "3.3 V",
+   "12 V"
+  ],
+  "answer": "B"
+ },
+ {
+  "question": "Which component normally limits the current through an LED?",
+  "options": [
+   "A series resistor",
+   "A bypass capacitor",
+   "A pull-up on the clock",
+   "A reverse diode"
+  ],
+  "answer": "A"
+ }
+]
