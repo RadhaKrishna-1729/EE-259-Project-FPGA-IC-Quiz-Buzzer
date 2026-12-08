@@ -3,11 +3,11 @@
 # 🔔 Grab Circuit: FPGA + Discrete-IC Quiz Buzzer System
 
 **A 4-player quiz buzzer that detects who pressed first, ranks every response and keeps score.**
-**The player logic is hand-built from ~32 basic logic ICs; the quizmaster runs on an Arty S7 FPGA, with an optional PC quiz window.**
+**The player logic is hand-built from ~45 basic logic ICs; the quizmaster runs on an Arty S7 FPGA, with an optional PC quiz window.**
 
 ![Course](https://img.shields.io/badge/course-EE%20259%20Digital%20Lab-blue)
 ![FPGA](https://img.shields.io/badge/FPGA-Arty%20S7--25%20(Spartan--7)-red)
-![ICs](https://img.shields.io/badge/player%20part-~32%20logic%20ICs-black)
+![ICs](https://img.shields.io/badge/player%20part-~45%20logic%20ICs-black)
 ![HDL](https://img.shields.io/badge/HDL-Verilog-informational)
 ![GUI](https://img.shields.io/badge/GUI-Python%20%2B%20UART-yellow)
 
@@ -45,7 +45,7 @@ All of the logic below (latching, rank detection, scoring, display multiplexing,
 
 | | |
 |---|---|
-| 🧱 **~32 discrete logic ICs** (approximate count from the board photos) across 7 breadboards build the complete player part: input latches, a "how many have pressed" counter, and per-player rank registers |
+| 🧱 **~45 discrete logic ICs** across 7 breadboards build the complete player part: input latches, a "how many have pressed" counter, and per-player rank registers |
 | 🧮 **Rank = number of players who have pressed so far.** A 4-input ones-counter made from XOR/AND gates gives this count directly, so no priority encoder or sequential arbiter is needed |
 | 🖥️ **Arty S7 FPGA quizmaster**: scores, leader LEDs (ties light several), order/score display switch, "HELLO" splash at start-up |
 | 🔢 **8 seven-segment displays (56 segments) driven by just 18 wires** using time-multiplexing (each player refreshed about 1,460 times a second) |
@@ -58,7 +58,7 @@ All of the logic below (latching, rank detection, scoring, display multiplexing,
 
 ```mermaid
 flowchart LR
-    subgraph PLAYERS["Player part · breadboards · ~32 logic ICs"]
+    subgraph PLAYERS["Player part · breadboards · ~45 logic ICs"]
         BTN["4 buzzer buttons<br/>P1–P4"] --> LATCH["Input latches<br/>(who has pressed)"]
         LATCH --> CNT["Ones-counter<br/>A = ⊕Pi · B = ⊕(Pi·Pj) · C = ∏Pi"]
         CNT --> DEC["3→8 decoder<br/>one / two / three / four"]
@@ -257,7 +257,7 @@ EE-259-Project-FPGA-IC-Quiz-Buzzer/
 
 | | Prototype (`prototype_fpga_only/`) | Final (`final/`) |
 |---|---|---|
-| Player part | Verilog on the FPGA (structural model of the IC logic) | **~32 discrete logic ICs** on breadboards |
+| Player part | Verilog on the FPGA (structural model of the IC logic) | **~45 discrete logic ICs** on breadboards |
 | Buzzers | Arty buttons or Pmod pins | Real push buttons on the IC board |
 | Rank format | One-hot, 4 bits per player | 3-bit binary, 0–4 |
 | Scoring | +1 per button, 0–20 | +1 / −1, −9 to 99 |
